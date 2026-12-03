@@ -19,6 +19,7 @@ resources:
 - kube-prometheus/application.yaml
 - kube-state-metrics/application.yaml
 - lennox-prometheus-exporter/application.yaml
+- local-path-provisioner.yaml
 - metrics-server/application.yaml
 # - obico/application.yaml
 - prometheus-blackbox-exporter/application.yaml

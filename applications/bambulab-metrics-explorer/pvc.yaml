@@ -5,6 +5,8 @@ metadata:
   name: bambulab-metrics-explorer-config
 spec:
   storageClassName: local-path
+  accessModes:
+    - ReadWriteOnce
   resources:
     requests:
       storage: 128Mi
