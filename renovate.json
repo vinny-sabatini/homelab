@@ -22,8 +22,6 @@
         "/.*deployment.yaml$/",
         "/.*grafana.yaml$/",
         "/.*renovate-operator.yaml$/",
-        "/.*seaweed.yaml$/",
-        "/.*seaweed-csi-driver.yaml$/",
         "/.*values.yaml$/",
         "/.*Upgrade.yaml$/"
       ],

@@ -4,9 +4,7 @@ kind: PersistentVolumeClaim
 metadata:
   name: bambulab-metrics-explorer-config
 spec:
-  storageClassName: seaweedfs
-  accessModes:
-    - ReadWriteMany
+  storageClassName: local-path
   resources:
     requests:
       storage: 128Mi

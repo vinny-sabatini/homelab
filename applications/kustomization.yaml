@@ -8,7 +8,6 @@ resources:
 - bambulab-metrics-explorer/application.yaml
 - cert-manager/application.yaml
 - cilium/application.yaml
-- cosi-crds/application.yaml
 - external-dns/application.yaml
 - external-secrets/application.yaml
 - gateway-crds/application.yaml
@@ -24,7 +23,6 @@ resources:
 # - obico/application.yaml
 - prometheus-blackbox-exporter/application.yaml
 - renovate-operator.yaml
-- seaweedfs/application.yaml
 - tuppr.yaml
 - unpoller/application.yaml
 - version-checker/application.yaml

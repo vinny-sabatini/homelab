@@ -6,8 +6,7 @@ server:
     data:
       enabled: true
       retain: false
-      storageClass: seaweedfs
-      accessMode: ReadWriteMany
+      storageClass: local-path
       size: 5Gi
 redis:
   image:
