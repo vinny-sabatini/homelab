@@ -58,7 +58,7 @@ spec:
               name: github
             extraEnv: []
             # renovate: datasource=docker
-            image: renovate/renovate:45.12.1
+            image: renovate/renovate:45.23.2
             parallelism: 5
             resources:
               requests:
