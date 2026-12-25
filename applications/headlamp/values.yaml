@@ -1,3 +1,5 @@
+clusterRoleBinding:
+  create: true
 httpRoute:
   enabled: true
   annotations:

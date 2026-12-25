@@ -30,7 +30,7 @@ spec:
             # This container watches the namespace for configmaps with the `dashboards` label
             # and creates files for all their keys under `FOLDER`
             # renovate: datasource=docker
-            - image: ghcr.io/kiwigrid/k8s-sidecar:2.14.3
+            - image: ghcr.io/kiwigrid/k8s-sidecar:2.19.0
               name: k8s-sidecar
               env:
                 - name: LABEL
@@ -85,4 +85,4 @@ spec:
     feature_toggles:
       dashboard.notebooks: "true"
   # renovate: datasource=docker depName=docker.io/grafana/grafana
-  version: 13.4.0
+  version: 13.4.1
